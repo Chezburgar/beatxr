@@ -1,0 +1,8 @@
+# three.js is vendored in ./vendor, so node_modules is only a build-time convenience.
+node_modules/
+
+# OS / editor cruft
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp
